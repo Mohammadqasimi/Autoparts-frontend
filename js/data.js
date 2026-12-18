@@ -188,6 +188,47 @@ const INVENTORY = [
     price: "",
     stock: "Paint code #N/A",
   },
+    {
+    cat: "New Arrival",
+    condition: "",
+    img: "photos/new1185.jpeg",
+    id: 144,
+    photos: ["photos/new1185.jpeg","photos/new1186.jpeg", "photos/new1187.jpeg", "photos/new1188.jpeg","photos/new1189.jpeg","photos/new1190.jpeg","photos/new1191.jpeg",],
+    catLabel: "ALL BODY PARTS",
+    title: "WRECKING 2018 HYUNDAI KONA",
+    fits: "Most Part Still Available we ship parts all over Australia",
+    // description:
+    price: "",
+    stock: "Paint code #Z3U",
+  },
+
+     {
+    cat: "New Arrival",
+    condition: "",
+    img: "photos/new1192.jpeg",
+    id: 145,
+    photos: ["photos/new1192.jpeg","photos/new1193.jpeg", "photos/new1194.jpeg", "photos/new1195.jpeg","photos/new1196.jpeg","photos/new1197.jpeg","photos/new1198.jpeg",],
+    catLabel: "ALL BODY PARTS",
+    title: "WRECKING 2021 KIA SELTOS",
+    fits: "Most Part Still Available we ship parts all over Australia",
+    // description:
+    price: "",
+    stock: "Paint code #B3A",
+  },
+
+     {
+    cat: "New Arrival",
+    condition: "",
+    img: "photos/new1200.jpeg",
+    id: 146,
+    photos: ["photos/new1200.jpeg","photos/new1199.jpeg", "photos/new1201.jpeg", "photos/new1202.jpeg","photos/new1203.jpeg","photos/new1204.jpeg","photos/new1205.jpeg",],
+    catLabel: "ALL BODY PARTS",
+    title: "WRECKING 2025 GWM JOLION",
+    fits: "Most Part Still Available we ship parts all over Australia",
+    // description:
+    price: "",
+    stock: "Paint code #FB",
+  },
 
    {
     cat: "New Arrival",
